@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-Este cronograma detalha as atividades previstas para o projeto de análise e previsão do crescimento da energia solar distribuída no Brasil. As Etapas 1, 2 e 3 foram concluídas em 31/08, 28/09 e 26/10. Cada atividade tem datas, responsável e situação (Concluída, Em andamento ou Pendente), indo além do calendário da disciplina. Na Etapa 3 a conferência com o painel da EPE passou para a Etapa 4, e foi incluída a modelagem por UF com ETS e SARIMA.
+Este cronograma detalha as atividades do projeto de análise e previsão do crescimento da energia solar distribuída no Brasil. As Etapas 1, 2 e 3 foram concluídas em 31/08, 28/09 e 26/10, e a Etapa 4 fecha o projeto em 30/11. Cada atividade tem datas, responsável e situação (Concluída, Em andamento, Pendente ou Não realizada), indo além do calendário da disciplina. Na Etapa 4 a modelagem por UF passou a usar uma UF por região, como sugerido no retorno da Etapa 3, e a conferência com o painel da EPE não foi realizada.
 
 ## ETAPA 2 – Referencial Teórico e Cronograma (28 dias)
 
@@ -39,17 +39,17 @@ Este cronograma detalha as atividades previstas para o projeto de análise e pre
 
 | **Período** | **Atividades** | **Responsável** | **Situação** |
 | --- | --- | --- | --- |
-| 27/10 - 31/10 | Conferência dos agregados com o painel da EPE | Vinícius Sabiá | Pendente |
-| 27/10 - 04/11 | Refinamento do SARIMAX com variável da Lei 14.300 | Daniel dos Santos | Em andamento |
-| 27/10 - 04/11 | Modelo Prophet com pontos de mudança | Vinícius Sabiá | Pendente |
-| 29/10 - 07/11 | Modelo LightGBM global para as UFs | Enzo Ferroni | Pendente |
-| 03/11 - 08/11 | Modelagem por UF com ETS e SARIMA | Daniel dos Santos | Em andamento |
+| 27/10 - 31/10 | Conferência dos agregados com o painel da EPE | Vinícius Sabiá | Não realizada |
+| 27/10 - 04/11 | Refinamento do SARIMAX com variável da Lei 14.300 | Daniel dos Santos | Concluída |
+| 27/10 - 04/11 | Modelo Prophet com pontos de mudança | Vinícius Sabiá | Concluída |
+| 29/10 - 07/11 | Modelo LightGBM global (Brasil e UFs) | Enzo Ferroni | Concluída |
+| 03/11 - 08/11 | Modelagem com uma UF por região | Daniel dos Santos | Concluída |
 | 09/11 | Checkpoint da Etapa 4 com o professor | Todos | Pendente |
-| 09/11 - 15/11 | Validação com origem móvel e comparação final dos modelos | Todos | Em andamento |
-| 14/11 - 18/11 | Previsões finais do Brasil e das UFs com intervalos | Enzo Ferroni | Pendente |
-| 16/11 - 22/11 | Resultados, discussão e conclusão no notebook | Daniel dos Santos e Vinícius Sabiá | Pendente |
+| 09/11 - 15/11 | Validação com origem móvel e comparação final dos modelos | Todos | Concluída |
+| 14/11 - 18/11 | Previsões finais do Brasil e das UFs com intervalos | Enzo Ferroni | Concluída |
+| 16/11 - 22/11 | Resultados, discussão e conclusão no notebook | Daniel dos Santos e Vinícius Sabiá | Concluída |
 | 20/11 - 26/11 | Slides e gravação do vídeo de apresentação | Todos | Pendente |
-| 24/11 - 29/11 | Revisão final, README e teste de execução do zero no Colab | Enzo Ferroni | Pendente |
+| 24/11 - 29/11 | Revisão final, README e teste de execução do zero no Colab | Enzo Ferroni | Em andamento |
 | 30/11 | Entrega final do projeto | Todos | Pendente |
 
 ## Linha do Tempo
@@ -95,8 +95,8 @@ gantt
 
 | **Membro da Equipe** | **Responsabilidades** |
 | --- | --- |
-| Daniel dos Santos | Elaboração do cronograma detalhado<br>Limpeza e filtro da fonte solar fotovoltaica<br>Construção das séries mensais do Brasil e das UFs<br>Tratamento das quebras (Lei 14.300 e migração do SISGD)<br>Refinamento do SARIMAX com variável da Lei 14.300<br>Modelagem por UF com ETS e SARIMA<br>Resultados, discussão e conclusão no notebook |
-| Enzo Ferroni | Desenho e discussão do pipeline da solução<br>Revisão do notebook e publicação no GitHub<br>Script de coleta automática da base da ANEEL<br>ACF, PACF, testes de estacionariedade e decomposição STL<br>Modelos de referência e modelos base (ETS e SARIMA)<br>Modelo LightGBM global para as UFs<br>Previsões finais do Brasil e das UFs com intervalos<br>Revisão final, README e teste de execução do zero no Colab |
+| Daniel dos Santos | Elaboração do cronograma detalhado<br>Limpeza e filtro da fonte solar fotovoltaica<br>Construção das séries mensais do Brasil e das UFs<br>Tratamento das quebras (Lei 14.300 e migração do SISGD)<br>Refinamento do SARIMAX com variável da Lei 14.300<br>Modelagem com uma UF por região<br>Resultados, discussão e conclusão no notebook |
+| Enzo Ferroni | Desenho e discussão do pipeline da solução<br>Revisão do notebook e publicação no GitHub<br>Script de coleta automática da base da ANEEL<br>ACF, PACF, testes de estacionariedade e decomposição STL<br>Modelos de referência e modelos base (ETS e SARIMA)<br>Modelo LightGBM global (Brasil e UFs)<br>Previsões finais do Brasil e das UFs com intervalos<br>Revisão final, README e teste de execução do zero no Colab |
 | Vinícius Sabiá | Escrita do referencial teórico<br>Análise gráfica da série nacional e por UF<br>Conferência dos agregados com o painel da EPE<br>Modelo Prophet com pontos de mudança<br>Resultados, discussão e conclusão no notebook |
 
 As atividades marcadas como Todos (levantamento bibliográfico, checkpoints, validação dos modelos, vídeo e entregas) são feitas em conjunto pelo grupo.

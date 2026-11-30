@@ -26,7 +26,7 @@ def tabelas(nivel):
         out.append("")
     return out
 md=["# Projeto Aplicado IV - Mackenzie (Cronograma Detalhado)","","## Visão Geral","",
-"Este cronograma detalha as atividades previstas para o projeto de análise e previsão do crescimento da energia solar distribuída no Brasil. As Etapas 1, 2 e 3 foram concluídas em 31/08, 28/09 e 26/10. Cada atividade tem datas, responsável e situação (Concluída, Em andamento ou Pendente), indo além do calendário da disciplina. Na Etapa 3 a conferência com o painel da EPE passou para a Etapa 4, e foi incluída a modelagem por UF com ETS e SARIMA.",""]
+"Este cronograma detalha as atividades do projeto de análise e previsão do crescimento da energia solar distribuída no Brasil. As Etapas 1, 2 e 3 foram concluídas em 31/08, 28/09 e 26/10, e a Etapa 4 fecha o projeto em 30/11. Cada atividade tem datas, responsável e situação (Concluída, Em andamento, Pendente ou Não realizada), indo além do calendário da disciplina. Na Etapa 4 a modelagem por UF passou a usar uma UF por região, como sugerido no retorno da Etapa 3, e a conferência com o painel da EPE não foi realizada.",""]
 md+=tabelas("##")
 md+=["## Linha do Tempo","","```mermaid","gantt","    title Cronograma do Projeto","    dateFormat  YYYY-MM-DD","    axisFormat  %d/%m"]
 for e in etapas:

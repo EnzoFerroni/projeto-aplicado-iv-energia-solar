@@ -13,9 +13,11 @@ Universidade Presbiteriana Mackenzie — Faculdade de Computação e Informátic
 > **English summary.** Time-series analysis and forecasting of distributed solar
 > generation growth in Brazil, using ANEEL's open data on micro and mini distributed
 > generation. The notebook downloads the data, builds monthly national and per-state
-> series, runs exploratory analysis and compares forecasting models (ETS and SARIMA
-> baselines) with MAE, RMSE and MAPE. Applied Project IV, Data Science, Universidade
-> Presbiteriana Mackenzie (2026). The documentation below is in Portuguese.
+> series, runs exploratory analysis and compares eleven forecasting models (naive
+> baselines, ETS, SARIMA/SARIMAX, Prophet, a global LightGBM and a forecast combination)
+> with MAE, RMSE, MAPE and MASE on a test year and a rolling origin, ending with a
+> 12-month forecast for Brazil and one state per region. Applied Project IV, Data Science,
+> Universidade Presbiteriana Mackenzie (2026). The documentation below is in Portuguese.
 ---
 
 ## Equipe
@@ -96,6 +98,33 @@ finais, todas executadas no mesmo notebook.
 
 ![Pipeline da solução](figuras/pipeline_solucao.png)
 
+## Resultados
+
+Onze modelos foram comparados nos 12 meses de teste (junho de 2025 a maio de 2026) e em uma
+validação com quatro origens móveis. Depois da Lei nº 14.300/2022 a série mudou de regime e
+ficou estável em 2025, e nenhum modelo superou o método ingênuo na média das origens. A
+combinação de ETS e SARIMAX foi a melhor técnica.
+
+| Modelo | RMSE médio na origem móvel (MW) | MASE |
+|---|---|---|
+| Ingênuo (último valor) | 135,82 | 0,82 |
+| Combinação (ETS e dois SARIMAX) | 145,96 | 0,88 |
+| ETS | 148,85 | 0,88 |
+| SARIMA simplificado | 160,86 | 0,97 |
+| Prophet | 170,63 | 1,00 |
+| LightGBM global | 221,49 | 1,19 |
+
+A previsão para junho de 2026 a maio de 2027 fica entre 9,3 e 9,7 GW de potência nova, perto
+dos 8,9 GW dos 12 meses anteriores, com o total chegando a cerca de 62 GW. A análise completa,
+com a previsão para uma UF de cada região, está nas seções Resultados e Discussão e Conclusão
+do notebook.
+
+![Previsão dos próximos 12 meses](figuras/resultado_previsao_final.png)
+
+## Apresentação
+
+Vídeo de apresentação: *(link do YouTube a incluir)*
+
 ## Como executar
 
 Todo o projeto está no notebook
@@ -112,7 +141,8 @@ Na primeira célula de dados o notebook baixa a base da ANEEL (cerca de 106 MB) 
 de Dados Abertos e, em seguida, gera as séries mensais e os gráficos. A execução completa leva
 poucos minutos. Como os parâmetros do ETS e do SARIMA são estimados por otimização numérica, os
 erros desses modelos podem variar um pouco conforme a versão das bibliotecas instaladas no Colab.
-As versões usadas nos resultados salvos aparecem na primeira célula de código.
+As versões usadas nos resultados salvos aparecem na primeira célula de código. O Prophet e o
+LightGBM já vêm instalados no Colab. Para rodar fora dele, instale também `prophet` e `lightgbm`.
 
 ## Estrutura do repositório
 
@@ -122,13 +152,14 @@ As versões usadas nos resultados salvos aparecem na primeira célula de código
 ├── LICENSE                           # licença MIT
 ├── .gitignore
 ├── notebooks/
-│   └── projeto_aplicado_IV_doc.ipynb # documento do projeto (Etapas 1, 2 e 3), com EDA e modelos
+│   └── projeto_aplicado_IV_doc.ipynb # documento completo do projeto (Etapas 1 a 4)
 ├── data/
 │   ├── README.md                     # origem dos dados
 │   ├── raw/                          # Parquet da ANEEL baixado pelo notebook (não versionado)
 │   └── processed/                    # séries mensais do Brasil e das UFs (não versionadas)
 ├── docs/
-│   └── cronograma.csv                # cronograma detalhado com situação (fonte do Gantt)
+│   ├── cronograma.csv                # cronograma detalhado com situação (fonte do Gantt)
+│   └── roteiro_video.md              # roteiro do vídeo de apresentação
 ├── scripts/
 │   ├── gerar_figuras_etapa2.py       # gera o pipeline e o Gantt
 │   └── gerar_cronograma_md.py        # gera o Cronograma.md
@@ -136,7 +167,8 @@ As versões usadas nos resultados salvos aparecem na primeira célula de código
     ├── pipeline_solucao.png          # pipeline da solução (revisado na Etapa 3)
     ├── cronograma_gantt.png          # cronograma em Gantt (atualizado na Etapa 3)
     ├── eda_*.png                     # gráficos da análise exploratória (Etapa 3)
-    └── modelo_*.png                  # resíduos e previsões dos modelos base (Etapa 3)
+    ├── modelo_*.png                  # resíduos e previsões dos modelos base (Etapa 3)
+    └── resultado_*.png               # comparação final e previsão dos próximos 12 meses (Etapa 4)
 ```
 
 Os dados brutos não são versionados neste repositório, em razão do volume e da
@@ -149,7 +181,7 @@ atualização diária na fonte. Ver [`data/README.md`](data/README.md).
 | 1 | 31/08/2026 | Definição do projeto, equipe, base de dados e documento inicial | Concluída |
 | 2 | 28/09/2026 | Referencial teórico, pipeline da solução e cronograma | Concluída |
 | 3 | 26/10/2026 | Análise exploratória, pré-processamento e modelos base (ETS e SARIMA) | Concluída |
-| 4 | 30/11/2026 | Comparação de modelos, resultados e entrega final | — |
+| 4 | 30/11/2026 | Comparação de modelos, resultados e entrega final | Em andamento (falta o vídeo) |
 
 O cronograma detalhado com todas as atividades está em [Cronograma.md](Cronograma.md).
 

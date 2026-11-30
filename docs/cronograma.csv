@@ -14,15 +14,15 @@ id,etapa,atividade,responsavel,inicio,fim,situacao
 13,3,Tratamento das quebras (Lei 14.300 e migração do SISGD),Daniel,16/10,20/10,Concluída
 14,3,Modelos de referência e modelos base (ETS e SARIMA),Enzo,19/10,23/10,Concluída
 15,3,Atualização do pipeline e do cronograma e entrega da Etapa 3,Todos,23/10,26/10,Concluída
-16,4,Conferência dos agregados com o painel da EPE,Vinícius,27/10,31/10,Pendente
-17,4,Refinamento do SARIMAX com variável da Lei 14.300,Daniel,27/10,04/11,Em andamento
-18,4,Modelo Prophet com pontos de mudança,Vinícius,27/10,04/11,Pendente
-19,4,Modelo LightGBM global para as UFs,Enzo,29/10,07/11,Pendente
-20,4,Modelagem por UF com ETS e SARIMA,Daniel,03/11,08/11,Em andamento
+16,4,Conferência dos agregados com o painel da EPE,Vinícius,27/10,31/10,Não realizada
+17,4,Refinamento do SARIMAX com variável da Lei 14.300,Daniel,27/10,04/11,Concluída
+18,4,Modelo Prophet com pontos de mudança,Vinícius,27/10,04/11,Concluída
+19,4,Modelo LightGBM global (Brasil e UFs),Enzo,29/10,07/11,Concluída
+20,4,Modelagem com uma UF por região,Daniel,03/11,08/11,Concluída
 21,4,Checkpoint da Etapa 4 com o professor,Todos,09/11,09/11,Pendente
-22,4,Validação com origem móvel e comparação final dos modelos,Todos,09/11,15/11,Em andamento
-23,4,Previsões finais do Brasil e das UFs com intervalos,Enzo,14/11,18/11,Pendente
-24,4,"Resultados, discussão e conclusão no notebook",Daniel e Vinícius,16/11,22/11,Pendente
+22,4,Validação com origem móvel e comparação final dos modelos,Todos,09/11,15/11,Concluída
+23,4,Previsões finais do Brasil e das UFs com intervalos,Enzo,14/11,18/11,Concluída
+24,4,"Resultados, discussão e conclusão no notebook",Daniel e Vinícius,16/11,22/11,Concluída
 25,4,Slides e gravação do vídeo de apresentação,Todos,20/11,26/11,Pendente
-26,4,"Revisão final, README e teste de execução do zero no Colab",Enzo,24/11,29/11,Pendente
+26,4,"Revisão final, README e teste de execução do zero no Colab",Enzo,24/11,29/11,Em andamento
 27,4,Entrega final do projeto,Todos,30/11,30/11,Pendente
