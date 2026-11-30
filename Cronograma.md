@@ -49,7 +49,7 @@ Este cronograma detalha as atividades do projeto de análise e previsão do cres
 | 14/11 - 18/11 | Previsões finais do Brasil e das UFs com intervalos | Enzo Ferroni | Concluída |
 | 16/11 - 22/11 | Resultados, discussão e conclusão no notebook | Daniel dos Santos e Vinícius Sabiá | Concluída |
 | 20/11 - 26/11 | Slides e gravação do vídeo de apresentação | Todos | Pendente |
-| 24/11 - 29/11 | Revisão final, README e teste de execução do zero no Colab | Enzo Ferroni | Em andamento |
+| 24/11 - 29/11 | Revisão final, README e teste de execução do zero no Colab | Enzo Ferroni | Concluída |
 | 30/11 | Entrega final do projeto | Todos | Pendente |
 
 ## Linha do Tempo
