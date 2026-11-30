@@ -44,7 +44,7 @@ Este cronograma detalha as atividades do projeto de análise e previsão do cres
 | 27/10 - 04/11 | Modelo Prophet com pontos de mudança | Vinícius Sabiá | Concluída |
 | 29/10 - 07/11 | Modelo LightGBM global (Brasil e UFs) | Enzo Ferroni | Concluída |
 | 03/11 - 08/11 | Modelagem com uma UF por região | Daniel dos Santos | Concluída |
-| 09/11 | Checkpoint da Etapa 4 com o professor | Todos | Pendente |
+| 09/11 | Checkpoint da Etapa 4 com o professor | Todos | Não realizada |
 | 09/11 - 15/11 | Validação com origem móvel e comparação final dos modelos | Todos | Concluída |
 | 14/11 - 18/11 | Previsões finais do Brasil e das UFs com intervalos | Enzo Ferroni | Concluída |
 | 16/11 - 22/11 | Resultados, discussão e conclusão no notebook | Daniel dos Santos e Vinícius Sabiá | Concluída |
@@ -110,7 +110,7 @@ As atividades marcadas como Todos (levantamento bibliográfico, checkpoints, val
 | Entrega da Etapa 2 (Referencial Teórico e Cronograma) | 28/09/2026 (concluída) |
 | Checkpoint da Etapa 3 | 05/10/2026 (concluído) |
 | Entrega da Etapa 3 (Implementação Parcial) | 26/10/2026 (concluída) |
-| Checkpoint da Etapa 4 | 09/11/2026 |
+| Checkpoint da Etapa 4 | 09/11/2026 (não realizado) |
 | Entrega Final e Vídeo de Apresentação | 30/11/2026 |
 
 ---

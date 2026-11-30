@@ -49,5 +49,5 @@ md+=["","As atividades marcadas como Todos (levantamento bibliográfico, checkpo
 "| Entrega da Etapa 1 (Definição do projeto e equipe) | 31/08/2026 (concluída) |",
 "| Checkpoint da Etapa 2 | 14/09/2026 (concluído) |","| Entrega da Etapa 2 (Referencial Teórico e Cronograma) | 28/09/2026 (concluída) |",
 "| Checkpoint da Etapa 3 | 05/10/2026 (concluído) |","| Entrega da Etapa 3 (Implementação Parcial) | 26/10/2026 (concluída) |",
-"| Checkpoint da Etapa 4 | 09/11/2026 |","| Entrega Final e Vídeo de Apresentação | 30/11/2026 |","","---",""]
+"| Checkpoint da Etapa 4 | 09/11/2026 (não realizado) |","| Entrega Final e Vídeo de Apresentação | 30/11/2026 |","","---",""]
 open("Cronograma.md","w",encoding="utf-8").write("\n".join(md))
