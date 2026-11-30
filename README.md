@@ -159,6 +159,7 @@ LightGBM já vêm instalados no Colab. Para rodar fora dele, instale também `pr
 │   └── processed/                    # séries mensais do Brasil e das UFs (não versionadas)
 ├── docs/
 │   ├── cronograma.csv                # cronograma detalhado com situação (fonte do Gantt)
+│   ├── apresentacao.pptx             # slides do vídeo, com as falas nas anotações
 │   └── roteiro_video.md              # roteiro do vídeo de apresentação
 ├── scripts/
 │   ├── gerar_figuras_etapa2.py       # gera o pipeline e o Gantt
