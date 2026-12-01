@@ -123,7 +123,7 @@ do notebook.
 
 ## Apresentação
 
-Vídeo de apresentação: [assistir no YouTube](https://youtu.be/BiteUeVBeXo)
+Vídeo de apresentação: [assistir no YouTube](https://youtu.be/BiteUeVBeXo) ou [baixar o MP4](https://github.com/EnzoFerroni/projeto-aplicado-iv-energia-solar/releases/download/video-apresentacao/apresentacao-projeto-aplicado-iv.mp4)
 
 ## Como executar
 
