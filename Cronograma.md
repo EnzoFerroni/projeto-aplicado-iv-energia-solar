@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-Este cronograma detalha as atividades do projeto de análise e previsão do crescimento da energia solar distribuída no Brasil. As Etapas 1, 2 e 3 foram concluídas em 31/08, 28/09 e 26/10, e a Etapa 4 fecha o projeto em 30/11. Cada atividade tem datas, responsável e situação (Concluída, Em andamento, Pendente ou Não realizada), indo além do calendário da disciplina. Na Etapa 4 a modelagem por UF passou a usar uma UF por região, como sugerido no retorno da Etapa 3, e a conferência com o painel da EPE não foi realizada.
+Este cronograma detalha as atividades do projeto de análise e previsão do crescimento da energia solar distribuída no Brasil. As quatro etapas foram concluídas em 31/08, 28/09, 26/10 e 30/11. Cada atividade tem datas, responsável e situação (Concluída, Em andamento, Pendente ou Não realizada), indo além do calendário da disciplina. Na Etapa 4 a modelagem por UF passou a usar uma UF por região, como sugerido no retorno da Etapa 3, e a conferência com o painel da EPE não foi realizada.
 
 ## ETAPA 2 – Referencial Teórico e Cronograma (28 dias)
 
@@ -48,9 +48,9 @@ Este cronograma detalha as atividades do projeto de análise e previsão do cres
 | 09/11 - 15/11 | Validação com origem móvel e comparação final dos modelos | Todos | Concluída |
 | 14/11 - 18/11 | Previsões finais do Brasil e das UFs com intervalos | Enzo Ferroni | Concluída |
 | 16/11 - 22/11 | Resultados, discussão e conclusão no notebook | Daniel dos Santos e Vinícius Sabiá | Concluída |
-| 20/11 - 26/11 | Slides e gravação do vídeo de apresentação | Todos | Pendente |
+| 20/11 - 26/11 | Slides e gravação do vídeo de apresentação | Todos | Concluída |
 | 24/11 - 29/11 | Revisão final, README e teste de execução do zero no Colab | Enzo Ferroni | Concluída |
-| 30/11 | Entrega final do projeto | Todos | Pendente |
+| 30/11 | Entrega final do projeto | Todos | Concluída |
 
 ## Linha do Tempo
 
@@ -111,6 +111,6 @@ As atividades marcadas como Todos (levantamento bibliográfico, checkpoints, val
 | Checkpoint da Etapa 3 | 05/10/2026 (concluído) |
 | Entrega da Etapa 3 (Implementação Parcial) | 26/10/2026 (concluída) |
 | Checkpoint da Etapa 4 | 09/11/2026 (não realizado) |
-| Entrega Final e Vídeo de Apresentação | 30/11/2026 |
+| Entrega Final e Vídeo de Apresentação | 30/11/2026 (concluída) |
 
 ---

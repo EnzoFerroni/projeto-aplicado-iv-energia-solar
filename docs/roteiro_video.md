@@ -2,7 +2,7 @@
 
 Duração pedida: de 5 a 10 minutos. Os slides estão em [apresentacao.pptx](apresentacao.pptx), com a fala
 de cada slide nas anotações do apresentador. Lidas em ritmo normal, as falas somam cerca de 8 minutos.
-Depois de publicar no YouTube, colocar o link no README e na seção Apresentação do notebook.
+Vídeo publicado: https://youtu.be/BiteUeVBeXo
 
 | Slides | Quem apresenta | Parte | Tempo aproximado |
 |---|---|---|---|

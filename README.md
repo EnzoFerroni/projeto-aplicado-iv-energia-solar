@@ -123,7 +123,7 @@ do notebook.
 
 ## Apresentação
 
-Vídeo de apresentação: *(link do YouTube a incluir)*
+Vídeo de apresentação: [assistir no YouTube](https://youtu.be/BiteUeVBeXo)
 
 ## Como executar
 
@@ -166,7 +166,7 @@ LightGBM já vêm instalados no Colab. Para rodar fora dele, instale também `pr
 │   └── gerar_cronograma_md.py        # gera o Cronograma.md
 └── figuras/
     ├── pipeline_solucao.png          # pipeline da solução (revisado na Etapa 3)
-    ├── cronograma_gantt.png          # cronograma em Gantt (atualizado na Etapa 3)
+    ├── cronograma_gantt.png          # cronograma em Gantt (atualizado na Etapa 4)
     ├── eda_*.png                     # gráficos da análise exploratória (Etapa 3)
     ├── modelo_*.png                  # resíduos e previsões dos modelos base (Etapa 3)
     └── resultado_*.png               # comparação final e previsão dos próximos 12 meses (Etapa 4)
@@ -182,7 +182,7 @@ atualização diária na fonte. Ver [`data/README.md`](data/README.md).
 | 1 | 31/08/2026 | Definição do projeto, equipe, base de dados e documento inicial | Concluída |
 | 2 | 28/09/2026 | Referencial teórico, pipeline da solução e cronograma | Concluída |
 | 3 | 26/10/2026 | Análise exploratória, pré-processamento e modelos base (ETS e SARIMA) | Concluída |
-| 4 | 30/11/2026 | Comparação de modelos, resultados e entrega final | Em andamento (falta o vídeo) |
+| 4 | 30/11/2026 | Comparação de modelos, resultados e entrega final | Concluída |
 
 O cronograma detalhado com todas as atividades está em [Cronograma.md](Cronograma.md).
 

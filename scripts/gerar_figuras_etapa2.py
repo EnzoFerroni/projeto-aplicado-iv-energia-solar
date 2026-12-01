@@ -67,8 +67,7 @@ for i, r in enumerate(rows):
     if marco:
         ax.plot(mdates.date2num(ini) + 0.5, yy, marker="D", color="black", ms=7)
     else:
-        ax.barh(yy, (fim - ini).days + 1, left=mdates.date2num(ini), height=0.6, color=cores[r["etapa"]], alpha=0.9,
-                hatch="//" if r["situacao"] == "Pendente" else None, edgecolor="white")
+        ax.barh(yy, (fim - ini).days + 1, left=mdates.date2num(ini), height=0.6, color=cores[r["etapa"]], alpha=0.9, edgecolor="white")
 labels = [f'{r["id"]}. {r["atividade"]}' for r in rows]
 ax.set_yticks(range(n)); ax.set_yticklabels(labels[::-1], fontsize=8)
 ax.xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.MO))
@@ -85,7 +84,6 @@ from matplotlib.patches import Patch
 from matplotlib.lines import Line2D
 ax.legend(handles=[Patch(color=cores["2"], label="Etapa 2"), Patch(color=cores["3"], label="Etapa 3"),
                    Patch(color=cores["4"], label="Etapa 4"),
-                   Patch(facecolor="#999999", hatch="//", edgecolor="white", label="Pendente"),
                    Line2D([], [], marker="D", color="black", ls="", label="Checkpoint / entrega")],
           loc="lower left", fontsize=8, frameon=False)
 ax.set_title("Cronograma do projeto (set. a nov. de 2026)", fontsize=12, weight="bold", loc="left")

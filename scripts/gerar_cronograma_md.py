@@ -26,7 +26,7 @@ def tabelas(nivel):
         out.append("")
     return out
 md=["# Projeto Aplicado IV - Mackenzie (Cronograma Detalhado)","","## Visão Geral","",
-"Este cronograma detalha as atividades do projeto de análise e previsão do crescimento da energia solar distribuída no Brasil. As Etapas 1, 2 e 3 foram concluídas em 31/08, 28/09 e 26/10, e a Etapa 4 fecha o projeto em 30/11. Cada atividade tem datas, responsável e situação (Concluída, Em andamento, Pendente ou Não realizada), indo além do calendário da disciplina. Na Etapa 4 a modelagem por UF passou a usar uma UF por região, como sugerido no retorno da Etapa 3, e a conferência com o painel da EPE não foi realizada.",""]
+"Este cronograma detalha as atividades do projeto de análise e previsão do crescimento da energia solar distribuída no Brasil. As quatro etapas foram concluídas em 31/08, 28/09, 26/10 e 30/11. Cada atividade tem datas, responsável e situação (Concluída, Em andamento, Pendente ou Não realizada), indo além do calendário da disciplina. Na Etapa 4 a modelagem por UF passou a usar uma UF por região, como sugerido no retorno da Etapa 3, e a conferência com o painel da EPE não foi realizada.",""]
 md+=tabelas("##")
 md+=["## Linha do Tempo","","```mermaid","gantt","    title Cronograma do Projeto","    dateFormat  YYYY-MM-DD","    axisFormat  %d/%m"]
 for e in etapas:
@@ -49,5 +49,5 @@ md+=["","As atividades marcadas como Todos (levantamento bibliográfico, checkpo
 "| Entrega da Etapa 1 (Definição do projeto e equipe) | 31/08/2026 (concluída) |",
 "| Checkpoint da Etapa 2 | 14/09/2026 (concluído) |","| Entrega da Etapa 2 (Referencial Teórico e Cronograma) | 28/09/2026 (concluída) |",
 "| Checkpoint da Etapa 3 | 05/10/2026 (concluído) |","| Entrega da Etapa 3 (Implementação Parcial) | 26/10/2026 (concluída) |",
-"| Checkpoint da Etapa 4 | 09/11/2026 (não realizado) |","| Entrega Final e Vídeo de Apresentação | 30/11/2026 |","","---",""]
+"| Checkpoint da Etapa 4 | 09/11/2026 (não realizado) |","| Entrega Final e Vídeo de Apresentação | 30/11/2026 (concluída) |","","---",""]
 open("Cronograma.md","w",encoding="utf-8").write("\n".join(md))
